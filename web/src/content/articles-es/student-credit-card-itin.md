@@ -17,7 +17,7 @@ relatedSlugs:
   - "cash-back-credit-card-itin-holders"
   - "store-credit-card-with-itin"
   - "secured-credit-card-with-itin"
-  - "credit-card-f1-visa-holders-itin"
+  - "credit-card-asylum-seeker-itin"
 faqs:
   - q: "¿Puedo obtener una tarjeta de crédito estudiantil con ITIN y sin historial crediticio en EE. UU.?"
     a: "Sí. Capital One Savor Student y Capital One Quicksilver Student aceptan solicitantes con ITIN que tienen historial crediticio limitado o nulo en EE. UU. Chase Freedom Rise también acepta ITIN y es más fácil de aprobar si primero abres una cuenta de cheques en Chase."

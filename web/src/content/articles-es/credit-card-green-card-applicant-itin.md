@@ -15,10 +15,10 @@ updatedAt: "2026-11-16"
 author: "Editorial Staff"
 category: "Tarjetas de crédito"
 relatedSlugs:
+  - "credit-card-asylum-seeker-itin"
   - "credit-card-undocumented-immigrants-itin"
   - "virtual-credit-card-itin-holders"
   - "credit-card-itin-non-residents"
-  - "income-requirements-credit-card-itin"
 faqs:
   - q: "¿Puedo obtener una tarjeta de crédito con un ITIN mientras mi solicitud de green card está pendiente?"
     a: "Sí. Tu ITIN es aceptado por varios emisores importantes, entre ellos Capital One y OpenSky. No necesitas esperar tu green card ni tu SSN para solicitar una."
