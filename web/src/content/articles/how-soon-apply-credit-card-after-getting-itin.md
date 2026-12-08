@@ -17,7 +17,7 @@ relatedSlugs:
   - "improve-credit-card-approval-odds-itin"
   - "apply-itin-credit-card-before-moving-to-us"
   - "build-credit-with-itin-credit-card"
-  - "2026-executive-order-itin-credit-card-applications"
+  - "itin-credit-card-immigration-status-public-charge"
 faqs:
   - q: "Do I have to wait after receiving my ITIN before applying for a credit card?"
     a: "No. There is no mandatory waiting period. You can submit a credit card application the same day your ITIN letter arrives from the IRS. Some issuers like OpenSky do not even check your credit report, so zero U.S. history is not a barrier."
