@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="es"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comisiones de tarjetas de crédito con ITIN</title><meta name="description" content="Las tarjetas con ITIN cobran cuota anual, comisión por transacción extranjera, pago tardío y adelanto de efectivo. Cuánto cuesta cada una y cómo evitarlas."><link rel="canonical" href="https://itincreditcard.com/es/articles/credit-card-fees-itin-holders"><link rel="alternate" hreflang="en" href="https://itincreditcard.com/articles/credit-card-fees-itin-holders"><link rel="alternate" hreflang="es" href="https://itincreditcard.com/es/articles/credit-card-fees-itin-holders"><link rel="alternate" hreflang="x-default" href="https://itincreditcard.com/articles/credit-card-fees-itin-holders"><meta property="og:type" content="website"><meta property="og:title" content="Comisiones de tarjetas de crédito con ITIN"><meta property="og:description" content="Las tarjetas con ITIN cobran cuota anual, comisión por transacción extranjera, pago tardío y adelanto de efectivo. Cuánto cuesta cada una y cómo evitarlas."><meta property="og:url" content="https://itincreditcard.com/es/articles/credit-card-fees-itin-holders"><meta property="og:site_name" content="ITIN Credit Card"><meta property="og:image" content="https://itincreditcard.com/og/credit-card-fees-itin-holders.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Comisiones de tarjetas de crédito con ITIN"><meta name="twitter:description" content="Las tarjetas con ITIN cobran cuota anual, comisión por transacción extranjera, pago tardío y adelanto de efectivo. Cuánto cuesta cada una y cómo evitarlas."><meta name="twitter:image" content="https://itincreditcard.com/og/credit-card-fees-itin-holders.png"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="theme-color" content="#22505A"><link rel="alternate" type="application/rss+xml" title="ITIN Credit Card | Guides" href="/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://itincreditcard.com/#organization","name":"ITIN Credit Card","legalName":"Timberline Ventures LLC","url":"https://itincreditcard.com","logo":"https://itincreditcard.com/icon-512.png","description":"ITINCreditCard.com helps ITIN holders get approved for credit cards without an SSN and build U.S. credit history, secured cards, unsecured cards, which issuers accept an ITIN, and how to raise your score. Independent guides and card matching.","sameAs":["https://www.wikidata.org/wiki/Q140083128","https://www.wikidata.org/wiki/Q140082434"],"publisher":{"@type":"Organization","name":"Timberline Ventures LLC","url":"https://timberlineventuresllc.com","sameAs":["https://www.wikidata.org/wiki/Q140082434"]}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ITIN Credit Card","url":"https://itincreditcard.com","description":"ITINCreditCard.com ayuda a personas con ITIN a ser aprobadas para tarjetas de crédito sin Seguro Social y a construir historial crediticio en EE. UU., tarjetas con garantía, tarjetas sin garantía, qué emisores aceptan un ITIN y cómo subir tu puntaje. Guías independientes y conexión con tarjetas.","inLanguage":"es-419","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://itincreditcard.com/articles?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script><meta name="google-site-verification" content="pxWBVK2JLcqCm9SiLFhVnJzHIWa1ifynMkxnbY0V8hA"><script async src="https://www.googletagmanager.com/gtag/js?id=G-TFJMHQLHMX"></script><script>(function(){const ga4Id = "G-TFJMHQLHMX";
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      // Astro wraps a `define:vars` inline script in an IIFE, so the function
+      // declaration above is scoped, not global. gtag('config') still worked
+      // (it only pushes to dataLayer, which gtag.js reads), so page_view and
+      // session_start looked healthy while `window.gtag` stayed undefined and
+      // itrack() below silently dropped EVERY custom event. affiliate_click,
+      // cta_click and cross_site_click recorded zero from launch until
+      // 2026-09-01. Publish it explicitly.
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', ga4Id, { anonymize_ip: true, send_page_view: true });
+    })();</script><meta name="google-adsense-account" content="ca-pub-1426577294682977"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1426577294682977" crossorigin="anonymous"></script><script>
+  (function () {
+    function itrack(name, params) {
+      if (window.gtag) window.gtag('event', name, params || {});
+    }
+    window.itrack = itrack;
+
+    // Outbound affiliate clicks (deep links carry rel="sponsored") and the
+    // primary apply CTA. page_path gives per-product attribution on money pages.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var rel = a.getAttribute('rel') || '';
+      var href = a.getAttribute('href') || '';
+      if (rel.indexOf('sponsored') > -1) {
+        itrack('affiliate_click', { link_url: href, page_path: location.pathname });
+      } else if (a.hasAttribute('data-cross-site')) {
+        // Cross-site router clicks (CrossSiteCallout). Added 2026-08-17 so a
+        // cross-property handoff is measurable on the SENDING side too, not just
+        // as a UTM'd referral landing on the sister site. Checked before
+        // btn-primary because a router CTA may carry both.
+        itrack('cross_site_click', {
+          link_url: href,
+          page_path: location.pathname,
+          campaign: a.getAttribute('data-cross-site') || '',
+        });
+      } else if (a.classList.contains('btn-primary') && href.indexOf('apply') > -1) {
+        itrack('cta_click', { link_url: href, page_path: location.pathname });
+      }
+    });
+  })();
+</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Comisiones de tarjetas de crédito con ITIN","description":"Las tarjetas con ITIN cobran cuota anual, comisión por transacción extranjera, pago tardío y adelanto de efectivo. Cuánto cuesta cada una y cómo evitarlas.","url":"https://itincreditcard.com/es/articles/credit-card-fees-itin-holders","inLanguage":"es-419","datePublished":"2026-12-10T00:00:00.000Z","dateModified":"2026-12-10T00:00:00.000Z","author":{"@type":"Organization","name":"Editorial Team","url":"https://itincreditcard.com/about","parentOrganization":{"@id":"https://itincreditcard.com/#organization"}},"publisher":{"@type":"Organization","name":"ITIN Credit Card","legalName":"Timberline Ventures LLC","url":"https://itincreditcard.com","logo":{"@type":"ImageObject","url":"https://itincreditcard.com/icon-512.png"}},"speakable":{"@type":"SpeakableSpecification","cssSelector":["#quick-answer"]},"mainEntityOfPage":{"@type":"WebPage","@id":"https://itincreditcard.com/es/articles/credit-card-fees-itin-holders"}}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://itincreditcard.com"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://itincreditcard.com/es/articles"},{"@type":"ListItem","position":3,"name":"Comisiones de tarjetas de crédito con ITIN","item":"https://itincreditcard.com/es/articles/credit-card-fees-itin-holders"}]}</script> <link rel="stylesheet" href="/_astro/_slug_.D8mdHOEz.css">
+<style>.related-links[data-astro-cid-xmiqtmid]{margin:36px 0 8px}.related-links[data-astro-cid-xmiqtmid] h2[data-astro-cid-xmiqtmid]{margin:0 0 14px;font-size:1.25rem}.related-links[data-astro-cid-xmiqtmid] ul[data-astro-cid-xmiqtmid]{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.related-links[data-astro-cid-xmiqtmid] a[data-astro-cid-xmiqtmid]{display:block;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text);font-weight:600;text-decoration:none;line-height:1.3;transition:border-color .15s ease,background .15s ease}.related-links[data-astro-cid-xmiqtmid] a[data-astro-cid-xmiqtmid]:hover{border-color:var(--primary);background:var(--surface-alt)}.sources-note[data-astro-cid-6jinirix]{margin:26px 0;padding:16px 18px;border:1px solid var(--border, #E7E2F2);border-left:4px solid var(--primary, #5B21B6);border-radius:var(--radius);background:var(--surface, #F7F5FC)}.sources-note-h[data-astro-cid-6jinirix]{margin:0 0 6px;font-weight:700;font-size:.95rem;color:var(--primary-dark, #4C1D95)}.sources-note-b[data-astro-cid-6jinirix]{margin:0;font-size:.92rem;line-height:1.55;color:var(--muted, #5C5470)}
+.author-bio[data-astro-cid-zm77yjld]{margin:28px 0;padding:18px 20px;border:1px solid var(--border, #e2e6ee);border-radius:var(--radius);background:var(--surface-2, #f7f9fc)}.author-bio-name[data-astro-cid-zm77yjld]{margin:0 0 6px;font-weight:700}.author-bio-role[data-astro-cid-zm77yjld]{font-weight:400;color:var(--muted, #5a6473)}.author-bio-text[data-astro-cid-zm77yjld]{margin:0 0 8px;font-size:.95rem;line-height:1.55}.author-bio-link[data-astro-cid-zm77yjld]{margin:0;font-size:.9rem}
+</style></head> <body> <div class="announce-bar"> Préstamos FHA para compradores con ITIN, con 3.5% de enganche.* <a href="/es/apply">Verifica si calificas</a> </div> <header class="site-header" id="site-header"> <div class="container nav-inner"> <a href="/es" class="brand">ITIN Credit Card<span class="dot">.</span></a> <nav class="nav-right" aria-label="Primary"> <ul class="nav-links"> <li><a href="/es">Inicio</a></li><li><a href="/es/itin-credit-cards-guide">Guía de Tarjetas</a></li><li><a href="/es/build-credit-with-itin">Construir Crédito</a></li><li><a href="/es/articles">Guías</a></li><li><a href="/es/about">Nosotros</a></li> </ul> <a href="/articles/credit-card-fees-itin-holders.html" class="lang-toggle" aria-label="Ver en English" hreflang="en"> <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg> English </a> <a href="/es/apply" class="btn btn-primary">Aplica aquí</a> <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-drawer"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg> </button> </nav> </div> <div class="nav-drawer" id="nav-drawer"> <ul> <li><a href="/es">Inicio</a></li><li><a href="/es/itin-credit-cards-guide">Guía de Tarjetas</a></li><li><a href="/es/build-credit-with-itin">Construir Crédito</a></li><li><a href="/es/articles">Guías</a></li><li><a href="/es/about">Nosotros</a></li> <li><a class="btn btn-primary btn-block" href="/es/apply">Aplica aquí</a></li> </ul> </div> </header> <script>
+  (function () {
+    var header = document.getElementById('site-header');
+    var toggle = document.getElementById('nav-toggle');
+    var drawer = document.getElementById('nav-drawer');
+    if (toggle && drawer) {
+      toggle.addEventListener('click', function () {
+        var open = drawer.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+    function onScroll() {
+      if (!header) return;
+      header.classList.toggle('scrolled', window.scrollY > 4);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+</script> <main>   <article class="container narrow" style="padding-top:18px;padding-bottom:24px" data-astro-cid-zm77yjld> <p class="crumbs" data-astro-cid-zm77yjld> <a href="/" data-astro-cid-zm77yjld>Home</a> &rsaquo;
+<a href="https://itincreditcard.com/es/articles" data-astro-cid-zm77yjld>Guías</a> &rsaquo;  <span data-astro-cid-zm77yjld>Comisiones de tarjetas de crédito con ITIN</span> </p> <span class="tag" data-astro-cid-zm77yjld>Tarjetas de crédito</span> <h1 style="margin-top:10px" data-astro-cid-zm77yjld>Comisiones de tarjetas de crédito con ITIN</h1> <p class="byline" data-astro-cid-zm77yjld>
+By <a href="/about" data-astro-cid-zm77yjld>Editorial Team</a> &middot; Cards &amp; Credit Building &middot;
+Published December 10, 2026 </p> <p class="disclosure"><strong>Aviso para anunciantes:</strong>ITIN Credit Card es un recurso
+    independiente. Algunos enlaces en esta página son de socios que nos
+    compensan, lo cual puede influir en qué productos mostramos y dónde. Esto no
+    cambia nuestra guía editorial y nunca tiene costo para ti. Consulta nuestro
+<a href="/es/disclosure">aviso completo</a>.
+</p> <section class="quick-answer" id="quick-answer"> <span class="label">Respuesta rápida</span> <p>Las tarjetas de crédito para titulares de ITIN pueden cobrar cuota anual ($0-$95), comisión por transacción extranjera (0%-3%), cargo por pago tardío (hasta $40) y comisión por adelanto de efectivo (3%-5%). La mayoría de las tarjetas aseguradas para principiantes cobran entre $0 y $35 al año. Conocer cada cargo antes de solicitar te permite elegir una tarjeta cuyo costo total se acerque a cero mientras construyes tu historial crediticio en EE. UU.</p> <p class="qa-sources"> <span class="qa-check" aria-hidden="true">&#10003;</span> <span>Verificado con:</span> <span>IRS ·</span><span>CFPB ·</span><span>Issuer disclosures</span> </p> </section> <!-- Highest-visibility article slot: above the fold, after the Quick Answer.
+         Credit Karma creative auto-matched to the article topic via its path. --> <div class="ck-ad ck-ad--inline"> <div class="ck-head"> <span class="ck-kicker">Una herramienta gratis que recomendamos</span> <span class="ck-disclosure">Advertisement</span> </div> <a class="ck-cta" href="https://www.awin1.com/cread.php?s=3641203&v=66532&q=475588&r=2931103&clickref=iccweb_ad_cards&clickref2=%2Fes%2Farticles%2Fcredit-card-fees-itin-holders" rel="sponsored nofollow" target="_blank" data-aff="ck-ad-cta" data-aff-topic="cards"> Compara las mejores tarjetas aquí <span aria-hidden="true">&rarr;</span> </a> <a class="ck-banner" href="https://www.awin1.com/cread.php?s=3641203&v=66532&q=475588&r=2931103&clickref=iccweb_ad_cards&clickref2=%2Fes%2Farticles%2Fcredit-card-fees-itin-holders" rel="sponsored nofollow" target="_blank" data-aff="ck-ad-banner" data-aff-topic="cards"> <img src="https://www.awin1.com/cshow.php?s=3641203&v=66532&q=475588&r=2931103" width="300" height="250" alt="Credit Karma, encuentra una tarjeta de crédito" loading="lazy"> </a> </div> <div class="article-body" data-astro-cid-zm77yjld>  <p>Los titulares de ITIN pueden obtener tarjetas de crédito sólidas en EE. UU., pero cada tarjeta incluye un listado de comisiones que puede reducir silenciosamente tus primeros meses de construcción de crédito si no lo lees con atención. Esta guía detalla cada tipo de cargo, te muestra exactamente cuánto cuesta en las tarjetas más comunes que aceptan ITIN, y te dice cuáles puedes evitar desde el primer día.</p>
+<h2 id="qué-comisiones-voy-a-ver-en-una-tarjeta-de-crédito-con-itin">¿Qué comisiones voy a ver en una tarjeta de crédito con ITIN?</h2>
+<p><em>Una pregunta muy frecuente:</em> los recién llegados que solicitan su primera tarjeta en EE. UU. se enfocan casi por completo en si los van a aprobar, y el listado de comisiones lo hojean o lo ignoran. Ese es un hábito costoso de adoptar desde el principio.</p>
+<p>Cinco tipos de cargos aparecen en prácticamente todas las tarjetas de crédito, tengas ITIN o SSN:</p>
+<ol>
+<li>Cuota anual: un cargo fijo anual por mantener la cuenta abierta.</li>
+<li>Comisión por transacción extranjera: un porcentaje que se agrega a las compras realizadas en moneda extranjera o procesadas fuera de EE. UU.</li>
+<li>Cargo por pago tardío: se cobra cuando tu pago mínimo llega después de la fecha límite.</li>
+<li>Comisión por adelanto de efectivo: se cobra cuando usas tu tarjeta para retirar dinero en efectivo o comprar giros postales.</li>
+<li>Cargo por pago rechazado: se cobra cuando el banco rechaza un pago que enviaste.</li>
+</ol>
+<p>Las tarjetas más accesibles para titulares de ITIN que empiezan sin historial crediticio en EE. UU. son las tarjetas aseguradas, y las mejores opciones para construir crédito cobran entre $0 y $35 al año. La tabla comparativa a continuación muestra el panorama completo de comisiones para las tarjetas que los titulares de ITIN solicitan con más frecuencia.</p>
+<h2 id="cómo-se-comparan-las-cuotas-anuales-entre-las-tarjetas-que-aceptan-itin">¿Cómo se comparan las cuotas anuales entre las tarjetas que aceptan ITIN?</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tarjeta</th><th>Cuota anual</th><th>Comisión por transacción extranjera</th><th>Cargo por pago tardío</th><th>Comisión por adelanto de efectivo</th><th>¿ITIN en línea?</th></tr></thead><tbody><tr><td>Capital One Platinum Secured</td><td>$0</td><td>0%</td><td>Hasta $40</td><td>3%-5% (mín. $10)</td><td>Sí</td></tr><tr><td>Capital One Quicksilver Secured</td><td>$0</td><td>0%</td><td>Hasta $40</td><td>3%-5% (mín. $10)</td><td>Sí</td></tr><tr><td>OpenSky Secured Visa</td><td>$35</td><td>3%</td><td>Hasta $38</td><td>5% (mín. $6)</td><td>Sí</td></tr><tr><td>OpenSky Plus Secured Visa</td><td>$0</td><td>3%</td><td>Hasta $38</td><td>5% (mín. $6)</td><td>Sí</td></tr><tr><td>Citi Secured Mastercard</td><td>$0</td><td>3%</td><td>Hasta $41</td><td>5% (mín. $10)</td><td>Preferible en sucursal</td></tr><tr><td>Discover it Secured</td><td>$0</td><td>0%</td><td>Primer cargo perdonado, luego hasta $41</td><td>5% (mín. $10)</td><td>Sí</td></tr><tr><td>Tilt Motion Visa (antes Petal)</td><td>$0</td><td>0%</td><td>Varía</td><td>Varía</td><td>Sí</td></tr><tr><td>Self Visa Credit Card</td><td>$0 el año 1, luego $25</td><td>3%</td><td>Hasta $15</td><td>N/A</td><td>Sí</td></tr></tbody></table>
+<p><em>Las tasas son variables y pueden cambiar. Verifica las condiciones actuales en el sitio web de cada emisor antes de solicitar.</em></p>
+<p>La decisión sobre la cuota anual suele ser la primera que vale la pena tomar con cuidado. Las estructuras de cuota mensual (que a veces se ven en tarjetas fintech de crédito bajo) pueden costarte entre $96 y $180 al año mientras se presentan como productos sin “cuota anual”. Esas cuotas mensuales de “mantenimiento” reducen silenciosamente tu límite de crédito sin darte nada a cambio.</p>
+<h2 id="vale-la-pena-la-cuota-anual-de-35-de-la-opensky-secured-para-titulares-de-itin">¿Vale la pena la cuota anual de $35 de la OpenSky Secured para titulares de ITIN?</h2>
+<p><em>Este tema surge mucho:</em> la OpenSky Secured Visa es una de las tarjetas ITIN más recomendadas porque no requiere verificación de crédito, pero esa conveniencia viene con una cuota anual de $35 y una comisión del 3% por transacción extranjera.</p>
+<p>Los $35 anuales equivalen a unos $2.92 al mes. Si necesitas una tarjeta sin verificación de crédito y no tienes los $300 que requiere la OpenSky Plus (que no cobra cuota anual), esos $35 son el precio de esa certeza.</p>
+<p>Si puedes calificar para la Capital One Platinum Secured, el cálculo cambia. Sí hace una verificación de crédito, pero acepta historiales crediticios limitados o inexistentes en EE. UU., no cobra cuota anual y no tiene comisión por transacción extranjera. El depósito mínimo reembolsable es de $49, $99 o $200 según tu perfil. Para la mayoría de los titulares de ITIN que tienen una dirección en EE. UU. y pueden pasar una preaprobación sin afectar su crédito, Capital One ofrece mejor valor durante un período de 12 a 18 meses de construcción de crédito.</p>
+<h2 id="qué-es-la-comisión-por-transacción-extranjera-y-por-qué-importa-más-para-los-inmigrantes">¿Qué es la comisión por transacción extranjera y por qué importa más para los inmigrantes?</h2>
+<p><em>Los lectores preguntan con frecuencia:</em> “Sigo comprando en tiendas de mi país o le mando dinero a mi familia. ¿Mi tarjeta de crédito de EE. UU. cobra extra por eso?”</p>
+<p>Sí, y esta es la comisión que más sorprende a los titulares de ITIN. La comisión por transacción extranjera (a veces llamada comisión por transacción internacional) suele ser el 3% del monto de la compra, y se aplica cada vez que la transacción se procesa en moneda extranjera o pasa por un banco fuera de EE. UU. En una compra internacional de $500, eso son $15 extra en tu estado de cuenta sin ningún aviso.</p>
+<p>Varias tarjetas que aceptan ITIN cobran el 0% en transacciones extranjeras. Las tarjetas Capital One, en toda su línea, no cobran nada en transacciones internacionales, que es una de las razones por las que aparecen con frecuencia en las listas de <a href="/es/best-itin-credit-cards">mejores tarjetas de crédito para ITIN</a>. La Discover it Secured también elimina la comisión por transacción extranjera. Las tarjetas OpenSky (estándar y Plus), la Citi Secured y la Self Visa cobran el 3%, así que si tus gastos internacionales son habituales, esas tarjetas te cuestan 3 centavos extra por cada dólar gastado en el extranjero o en línea con comerciantes de otros países.</p>
+<p>Según el Consumer Financial Protection Bureau (CFPB), la comisión por transacción extranjera es uno de los costos de tarjeta de crédito que los nuevos tarjetahabientes pasan por alto con más frecuencia. Elegir desde el inicio una tarjeta con tasa del 0% es más sencillo que intentar rastrear qué compras activarán el cargo.</p>
+<h2 id="cuánto-puede-costarme-un-cargo-por-pago-tardío-y-cómo-lo-evito">¿Cuánto puede costarme un cargo por pago tardío y cómo lo evito?</h2>
+<p>El cargo por pago tardío está limitado por la Ley CARD de 2009 (ajustada periódicamente por inflación). En 2026, la mayoría de los emisores cobran hasta $40 por pago tardío, aunque algunos cobran menos en la primera ocurrencia.</p>
+<p>Hay también un segundo costo que no aparece en tu estado de cuenta: el historial de pagos representa el 35% de tu puntaje FICO, y un solo pago con 30 días de retraso puede bajar tu puntaje entre 60 y 110 puntos, dependiendo de tu perfil actual.</p>
+<p>Esa combinación (el cargo en dinero más el daño al puntaje) convierte los pagos tardíos en el error más caro que puede cometer un titular de ITIN durante los primeros 12 meses de construcción de crédito. La solución es sencilla: configura el pago automático por al menos el monto mínimo el mismo día que recibas tu tarjeta. El pago automático protege tu historial de pagos; luego puedes pagar el saldo restante de forma manual antes de la fecha límite para evitar intereses.</p>
+<p>Un punto a favor: la Discover it Secured perdona el primer cargo por pago tardío, lo cual es útil para los nuevos tarjetahabientes que aún están aprendiendo el ciclo de facturación.</p>
+<h2 id="qué-son-los-cargos-por-adelanto-de-efectivo-y-debería-usar-esa-función-alguna-vez">¿Qué son los cargos por adelanto de efectivo y debería usar esa función alguna vez?</h2>
+<p><em>Una pregunta que escuchamos mucho:</em> “Mi tarjeta tiene una opción de adelanto de efectivo en el cajero automático. ¿Es lo mismo que usar mi tarjeta de débito?”</p>
+<p>No lo es. Un adelanto de efectivo es una de las cosas más caras que puedes hacer con una tarjeta de crédito, tengas ITIN o SSN. Los costos se acumulan rápido:</p>
+<p>Comisión por adelanto de efectivo: normalmente entre el 3% y el 5% del monto retirado, con un mínimo de $5-$10. En un retiro de $200, eso son $10 de entrada antes de pagar un centavo de interés.</p>
+<p>APR más alto: los adelantos de efectivo casi siempre tienen una tasa separada (con frecuencia del 25%-30% o más) por encima del APR estándar de compras.</p>
+<p>Sin período de gracia: los intereses empiezan a acumularse el mismo día que recibes el adelanto. Con las compras normales, tienes hasta la fecha límite para pagar el total sin intereses. Con los adelantos de efectivo, eso no funciona así.</p>
+<p>El APR de una tarjeta asegurada suele ser del 22%-29% variable, y pagar solo el mínimo en un saldo de $300 puede costarte más en intereses que la cuota anual de la tarjeta. Ese cálculo empeora con los adelantos de efectivo, donde la tasa más alta y la acumulación inmediata de intereses crecen rápidamente. Para los titulares de ITIN que necesitan efectivo con urgencia, una tarjeta de débito, una transferencia bancaria o una app de envío de dinero casi siempre resulta más económica.</p>
+<h2 id="qué-comisiones-puedo-llevar-a-cero-de-forma-realista-con-una-tarjeta-itin">¿Qué comisiones puedo llevar a cero de forma realista con una tarjeta ITIN?</h2>
+<p>La cuota anual, la comisión por transacción extranjera y el cargo por pago tardío pueden llegar a $0 con la tarjeta correcta y buenos hábitos.</p>
+<p>Cuota anual a $0: elige la Capital One Platinum Secured, la Capital One Quicksilver Secured, la Discover it Secured, la Citi Secured o la OpenSky Plus. Todas tienen cuota anual de $0 y aceptan solicitantes con ITIN. Consulta <a href="/es/articles/no-annual-fee-credit-card-itin">tarjetas de crédito sin cuota anual para titulares de ITIN</a> para ver la lista completa y actualizada.</p>
+<p>Comisión por transacción extranjera a $0: usa una tarjeta Capital One o la Discover it Secured para cualquier compra internacional o en el extranjero. Ambas cobran 0% en transacciones extranjeras.</p>
+<p>Cargo por pago tardío a $0: configura el pago automático por al menos el monto mínimo el día que llegue tu tarjeta. Si el pago automático está activo, no pagarás cargos por tardanza.</p>
+<p>Comisión por adelanto de efectivo a $0: simplemente no uses esa función. Para necesidades de efectivo, usa una tarjeta de débito o una app de transferencia de dinero.</p>
+<p>El cargo por pago rechazado (normalmente entre $29 y $40) se evita asegurándote de que tu cuenta bancaria tenga fondos suficientes para cubrir el pago antes de que se ejecute el cobro automático. Revisa tu saldo uno o dos días antes de la fecha de pago y nunca lo activarás.</p>
+<p>Para ver en detalle cómo aprovechar al máximo tu tarjeta una vez que las comisiones están bajo control, <a href="/es/articles/how-to-use-itin-credit-card-responsibly">cómo usar una tarjeta de crédito ITIN de forma responsable</a> cubre hábitos de gasto y uso del límite de crédito.</p>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+<p>¿Las tarjetas de crédito para ITIN cobran más comisiones que las tarjetas con SSN?
+No por tener ITIN. Las comisiones de las tarjetas que aceptan ITIN las fijan las condiciones estándar del emisor, no tu tipo de número de identificación fiscal. Las tarjetas aseguradas para quienes construyen crédito por primera vez pueden tener APR un poco más altas, pero las cuotas anuales, los cargos por pago tardío y las comisiones por transacción extranjera siguen el mismo esquema que las tarjetas equivalentes con SSN del mismo emisor.</p>
+<p>¿Qué tarjeta de crédito ITIN no cobra cuota anual ni comisión por transacción extranjera?
+La Capital One Platinum Secured y la Capital One Quicksilver Secured no cobran cuota anual ni comisión por transacción extranjera, y ambas aceptan solicitantes con ITIN en línea. La Discover it Secured también tiene cuota anual de $0 y cobra 0% en transacciones extranjeras.</p>
+<p>¿Cuánto es el cargo por pago tardío en una tarjeta asegurada típica para ITIN?
+La mayoría de los emisores principales cobran hasta $40 por ocurrencia. La Discover it Secured perdona el primer cargo por pago tardío. Configurar el pago automático por al menos el monto mínimo elimina este cargo por completo.</p>
+<p>¿Alguna vez debería usar el adelanto de efectivo en mi tarjeta de crédito ITIN?
+Casi nunca. Los adelantos de efectivo suelen costar entre el 3% y el 5% del monto retirado, generan intereses desde el primer día sin período de gracia y tienen un APR más alto que las compras normales. Usa una tarjeta de débito o una app de transferencia de dinero en su lugar.</p>
+<p>¿La OpenSky Secured Visa cobra comisión por transacción extranjera?
+Sí, la OpenSky Secured Visa estándar cobra una comisión del 3% por transacción extranjera. Si compras en el extranjero o envías pagos fuera de EE. UU., una tarjeta Capital One con 0% de comisión por transacción extranjera es una mejor opción.</p> <section> <h2>Guías relacionadas</h2> <ul class="lead-list"> <li><a href="/es/articles/low-apr-credit-card-itin-holders">low apr credit card itin holders</a></li><li><a href="/es/articles/no-foreign-transaction-fee-credit-card-itin">no foreign transaction fee credit card itin</a></li><li><a href="/es/articles/itin-credit-card-credit-bureau-reporting">itin credit card credit bureau reporting</a></li><li><a href="/es/articles/itin-credit-card-hotels-car-rentals">itin credit card hotels car rentals</a></li> </ul> </section> </div> <aside class="sources-note" data-astro-cid-6jinirix> <p class="sources-note-h" data-astro-cid-6jinirix>Cómo investigamos esta página</p> <p class="sources-note-b" data-astro-cid-6jinirix>
+Esta guía la escribió y revisó nuestro equipo editorial a partir de fuentes
+      primarias, el IRS, la CFPB, la FTC, FICO, Experian, Equifax y TransUnion, los materiales publicados por los emisores de tarjetas, en lugar de otros blogs. Las cifras, tarifas y
+      requisitos se cotejan con esa documentación antes de publicar; los términos
+      específicos de cada tarjeta cambian, así que verifícalos con el emisor. No
+      inventamos estadísticas, probabilidades de aprobación ni términos de
+      producto. Lee nuestra <a href="/es/editorial-policy" data-astro-cid-6jinirix>política editorial</a> completa.
+</p> </aside>  <div class="ck-ad ck-ad--inline"> <div class="ck-head"> <span class="ck-kicker">Una herramienta gratis que recomendamos</span> <span class="ck-disclosure">Advertisement</span> </div> <a class="ck-cta" href="https://www.awin1.com/cread.php?s=3641203&v=66532&q=475588&r=2931103&clickref=iccweb_ad_cards&clickref2=%2Fes%2Farticles%2Fcredit-card-fees-itin-holders" rel="sponsored nofollow" target="_blank" data-aff="ck-ad-cta" data-aff-topic="cards"> Compara las mejores tarjetas aquí <span aria-hidden="true">&rarr;</span> </a> <a class="ck-banner" href="https://www.awin1.com/cread.php?s=3641203&v=66532&q=475588&r=2931103&clickref=iccweb_ad_cards&clickref2=%2Fes%2Farticles%2Fcredit-card-fees-itin-holders" rel="sponsored nofollow" target="_blank" data-aff="ck-ad-banner" data-aff-topic="cards"> <img src="https://www.awin1.com/cshow.php?s=3641203&v=66532&q=475588&r=2931103" width="300" height="250" alt="Credit Karma, encuentra una tarjeta de crédito" loading="lazy"> </a> </div> <div class="inline-cta"> <h3>¿Listo para explorar tus opciones?</h3> <p style="color:var(--muted);max-width:34em;margin:0 auto 18px">Conéctate con emisores de tarjetas que aceptan ITIN. Sin Seguro Social y revisar no afecta tu crédito.</p> <a class="btn btn-primary btn-lg" href="/es/apply">Encuentra tu tarjeta</a> </div> <aside class="author-bio" data-astro-cid-zm77yjld> <p class="author-bio-name" data-astro-cid-zm77yjld>Editorial Team<span class="author-bio-role" data-astro-cid-zm77yjld> &middot; Cards &amp; Credit Building</span></p> <p class="author-bio-text" data-astro-cid-zm77yjld>El equipo editorial de ITIN Credit Card escribe y edita nuestras guías en lenguaje sencillo sobre tarjetas de crédito y la construcción de crédito para personas con ITIN y extranjeros en EE. UU. Cada guía se construye a partir de fuentes primarias, el IRS, el CFPB, los principales burós de crédito y los materiales publicados por los propios emisores, y se revisa antes de publicarse. Publicamos en inglés y español.</p> <p class="author-bio-link" data-astro-cid-zm77yjld><a href="/es/about" data-astro-cid-zm77yjld>Sobre nuestro equipo editorial</a></p> </aside> <nav class="related-links" aria-label="Related guides" data-astro-cid-xmiqtmid> <h2 data-astro-cid-xmiqtmid>Related guides</h2> <ul data-astro-cid-xmiqtmid> <li data-astro-cid-xmiqtmid><a href="/es/itin-credit-cards-guide" data-astro-cid-xmiqtmid>Guía de Tarjetas de Crédito ITIN</a></li><li data-astro-cid-xmiqtmid><a href="/es/secured-credit-cards" data-astro-cid-xmiqtmid>Tarjetas con Garantía</a></li><li data-astro-cid-xmiqtmid><a href="/es/best-itin-credit-cards" data-astro-cid-xmiqtmid>Mejores Tarjetas ITIN</a></li><li data-astro-cid-xmiqtmid><a href="/es/credit-cards-that-accept-itin" data-astro-cid-xmiqtmid>Tarjetas que Aceptan ITIN</a></li><li data-astro-cid-xmiqtmid><a href="/es/unsecured-credit-cards" data-astro-cid-xmiqtmid>Tarjetas sin Garantía</a></li><li data-astro-cid-xmiqtmid><a href="/es/build-credit-with-itin" data-astro-cid-xmiqtmid>Construir Crédito</a></li><li data-astro-cid-xmiqtmid><a href="/es/business-credit-cards" data-astro-cid-xmiqtmid>Tarjetas de Negocio</a></li><li data-astro-cid-xmiqtmid><a href="/es/how-to-get-an-itin" data-astro-cid-xmiqtmid>Cómo Obtener un ITIN</a></li><li data-astro-cid-xmiqtmid><a href="/es/articles" data-astro-cid-xmiqtmid>Todas las Guías</a></li> </ul> </nav>  <section class="faq"><h2>Preguntas frecuentes</h2><details class="faq-item"><summary>¿Las tarjetas de crédito para ITIN cobran más comisiones que las tarjetas con SSN?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="faq-a">No necesariamente. Las comisiones de las tarjetas que aceptan ITIN las fijan las condiciones estándar del emisor, no tu tipo de número de identificación fiscal. Las tarjetas aseguradas para quienes están construyendo crédito por primera vez pueden tener APR un poco más altas, pero las cuotas anuales, los cargos por pago tardío y las comisiones por transacción extranjera siguen el mismo esquema que las tarjetas equivalentes con SSN del mismo emisor.</p></details><details class="faq-item"><summary>¿Qué tarjeta de crédito ITIN no cobra cuota anual ni comisión por transacción extranjera?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="faq-a">La Capital One Platinum Secured y la Capital One Quicksilver Secured no cobran cuota anual ni comisión por transacción extranjera, y ambas aceptan solicitantes con ITIN. La Tilt Motion Visa (antes Petal) tampoco cobra cuota anual ni comisión por transacción extranjera para los titulares de ITIN que califican.</p></details><details class="faq-item"><summary>¿Cuánto es el cargo por pago tardío en una tarjeta asegurada típica para ITIN?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="faq-a">La mayoría de los emisores principales limitan el cargo por pago tardío a $40 por ocurrencia, según las reglas de la Ley CARD. Algunas tarjetas aseguradas, como la Discover it Secured, perdonan el primer cargo por pago tardío. Configurar el pago automático por al menos el monto mínimo elimina este cargo por completo.</p></details><details class="faq-item"><summary>¿Alguna vez debería usar el adelanto de efectivo en mi tarjeta de crédito ITIN?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="faq-a">Casi nunca. Los adelantos de efectivo en tarjetas de crédito ITIN suelen costar entre el 3% y el 5% del monto retirado (mínimo $5-$10), generan intereses desde el primer día sin período de gracia y tienen un APR más alto que las compras normales. Es mucho mejor usar tu tarjeta de débito o hacer una transferencia bancaria.</p></details><details class="faq-item"><summary>¿La OpenSky Secured Visa cobra comisión por transacción extranjera?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="faq-a">Sí. La OpenSky Secured Visa estándar cobra una comisión del 3% en compras realizadas fuera de Estados Unidos o en moneda extranjera. Si envías dinero al exterior o compras en sitios web de otros países, una tarjeta Capital One (con 0% de comisión por transacción extranjera) es una mejor opción.</p></details><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Las tarjetas de crédito para ITIN cobran más comisiones que las tarjetas con SSN?","acceptedAnswer":{"@type":"Answer","text":"No necesariamente. Las comisiones de las tarjetas que aceptan ITIN las fijan las condiciones estándar del emisor, no tu tipo de número de identificación fiscal. Las tarjetas aseguradas para quienes están construyendo crédito por primera vez pueden tener APR un poco más altas, pero las cuotas anuales, los cargos por pago tardío y las comisiones por transacción extranjera siguen el mismo esquema que las tarjetas equivalentes con SSN del mismo emisor."}},{"@type":"Question","name":"¿Qué tarjeta de crédito ITIN no cobra cuota anual ni comisión por transacción extranjera?","acceptedAnswer":{"@type":"Answer","text":"La Capital One Platinum Secured y la Capital One Quicksilver Secured no cobran cuota anual ni comisión por transacción extranjera, y ambas aceptan solicitantes con ITIN. La Tilt Motion Visa (antes Petal) tampoco cobra cuota anual ni comisión por transacción extranjera para los titulares de ITIN que califican."}},{"@type":"Question","name":"¿Cuánto es el cargo por pago tardío en una tarjeta asegurada típica para ITIN?","acceptedAnswer":{"@type":"Answer","text":"La mayoría de los emisores principales limitan el cargo por pago tardío a $40 por ocurrencia, según las reglas de la Ley CARD. Algunas tarjetas aseguradas, como la Discover it Secured, perdonan el primer cargo por pago tardío. Configurar el pago automático por al menos el monto mínimo elimina este cargo por completo."}},{"@type":"Question","name":"¿Alguna vez debería usar el adelanto de efectivo en mi tarjeta de crédito ITIN?","acceptedAnswer":{"@type":"Answer","text":"Casi nunca. Los adelantos de efectivo en tarjetas de crédito ITIN suelen costar entre el 3% y el 5% del monto retirado (mínimo $5-$10), generan intereses desde el primer día sin período de gracia y tienen un APR más alto que las compras normales. Es mucho mejor usar tu tarjeta de débito o hacer una transferencia bancaria."}},{"@type":"Question","name":"¿La OpenSky Secured Visa cobra comisión por transacción extranjera?","acceptedAnswer":{"@type":"Answer","text":"Sí. La OpenSky Secured Visa estándar cobra una comisión del 3% en compras realizadas fuera de Estados Unidos o en moneda extranjera. Si envías dinero al exterior o compras en sitios web de otros países, una tarjeta Capital One (con 0% de comisión por transacción extranjera) es una mejor opción."}}]}</script></section> </article>  </main> <footer class="site-footer" data-astro-cid-sz7xmlte> <div class="container" data-astro-cid-sz7xmlte> <div class="footer-grid" data-astro-cid-sz7xmlte> <div data-astro-cid-sz7xmlte> <div class="footer-brand" data-astro-cid-sz7xmlte>ITIN Credit Card<span style="color:var(--accent)" data-astro-cid-sz7xmlte>.</span></div> <p data-astro-cid-sz7xmlte>Tarjetas de Crédito y Construcción de Crédito para Personas con ITIN.</p> <h4 data-astro-cid-sz7xmlte>Por qué confiar en nosotros</h4> <ul class="footer-trust" data-astro-cid-sz7xmlte> <li data-astro-cid-sz7xmlte><span class="tick" data-astro-cid-sz7xmlte>&#10003;</span> Independientes, no somos emisor de tarjetas ni banco</li> <li data-astro-cid-sz7xmlte><span class="tick" data-astro-cid-sz7xmlte>&#10003;</span> Siempre gratis</li> <li data-astro-cid-sz7xmlte><span class="tick" data-astro-cid-sz7xmlte>&#10003;</span> Tu información se mantiene privada</li> </ul>  <p class="footer-operator" data-astro-cid-sz7xmlte> Operado por <strong data-astro-cid-sz7xmlte>Timberline Ventures LLC</strong><br data-astro-cid-sz7xmlte> <a href="mailto:info@timberlineventuresllc.com" data-astro-cid-sz7xmlte>info@timberlineventuresllc.com</a> </p> </div> <div data-astro-cid-sz7xmlte> <h4 data-astro-cid-sz7xmlte>Tarjetas</h4> <ul class="footer-links" data-astro-cid-sz7xmlte> <li data-astro-cid-sz7xmlte><a href="/es/secured-credit-cards" data-astro-cid-sz7xmlte>Tarjetas con Garantía</a></li><li data-astro-cid-sz7xmlte><a href="/es/best-itin-credit-cards" data-astro-cid-sz7xmlte>Mejores Tarjetas ITIN</a></li><li data-astro-cid-sz7xmlte><a href="/es/credit-cards-that-accept-itin" data-astro-cid-sz7xmlte>Tarjetas que Aceptan ITIN</a></li><li data-astro-cid-sz7xmlte><a href="/es/unsecured-credit-cards" data-astro-cid-sz7xmlte>Tarjetas sin Garantía</a></li><li data-astro-cid-sz7xmlte><a href="/es/build-credit-with-itin" data-astro-cid-sz7xmlte>Construir Crédito</a></li><li data-astro-cid-sz7xmlte><a href="/es/business-credit-cards" data-astro-cid-sz7xmlte>Tarjetas de Negocio</a></li><li data-astro-cid-sz7xmlte><a href="/es/how-to-get-an-itin" data-astro-cid-sz7xmlte>Cómo Obtener un ITIN</a></li> </ul> </div> <div data-astro-cid-sz7xmlte> <h4 data-astro-cid-sz7xmlte>Recursos</h4> <ul class="footer-links" data-astro-cid-sz7xmlte> <li data-astro-cid-sz7xmlte><a href="/es/itin-credit-cards-guide" data-astro-cid-sz7xmlte>Guía de Tarjetas</a></li><li data-astro-cid-sz7xmlte><a href="/es/articles" data-astro-cid-sz7xmlte>Todas las Guías</a></li><li data-astro-cid-sz7xmlte><a href="/es/apply" data-astro-cid-sz7xmlte>Encuentra tu tarjeta</a></li><li data-astro-cid-sz7xmlte><a href="/es/about" data-astro-cid-sz7xmlte>Nosotros</a></li><li data-astro-cid-sz7xmlte><a href="/es/contact" data-astro-cid-sz7xmlte>Contacto</a></li> </ul> </div> <div data-astro-cid-sz7xmlte> <h4 data-astro-cid-sz7xmlte>Legal</h4> <ul class="footer-links" data-astro-cid-sz7xmlte> <li data-astro-cid-sz7xmlte><a href="/es/editorial-policy" data-astro-cid-sz7xmlte>Política Editorial</a></li><li data-astro-cid-sz7xmlte><a href="/es/privacy" data-astro-cid-sz7xmlte>Política de Privacidad</a></li><li data-astro-cid-sz7xmlte><a href="/es/terms" data-astro-cid-sz7xmlte>Términos de Uso</a></li><li data-astro-cid-sz7xmlte><a href="/es/disclosure" data-astro-cid-sz7xmlte>Aviso para Anunciantes</a></li> </ul> </div> </div> <div class="footer-network" data-astro-cid-sz7xmlte> <h4 data-astro-cid-sz7xmlte>Más Recursos para Personas con ITIN</h4> <ul data-astro-cid-sz7xmlte> <li data-astro-cid-sz7xmlte> <a href="https://itinlending.net" data-astro-cid-sz7xmlte>Préstamos e Hipotecas ITIN</a> <span data-astro-cid-sz7xmlte>Préstamos de auto, personales y de negocio e hipotecas con ITIN</span> </li><li data-astro-cid-sz7xmlte> <a href="https://itincreditscore.com" data-astro-cid-sz7xmlte>Puntaje de Crédito con ITIN</a> <span data-astro-cid-sz7xmlte>Consulta, construye y mejora tu crédito con un ITIN</span> </li> </ul> </div> <div class="footer-disclaimer" data-astro-cid-sz7xmlte> <p data-astro-cid-sz7xmlte>
+&copy; 2026 ITINCreditCard.com, operado por Timberline Ventures LLC. Todos los derechos reservados.
+ITIN Credit Card es un recurso independiente de información y referencia. No
+          somos un banco, emisor de tarjetas ni organización de reparación de
+          crédito, y no tomamos decisiones de crédito ni emitimos tarjetas. La
+          información de este sitio tiene fines educativos generales y no
+          constituye asesoría financiera, legal ni fiscal. Los productos de
+          tarjetas de crédito y los términos de aprobación los establecen emisores
+          externos y están sujetos a su aprobación y a la ley aplicable. Podemos
+          recibir compensación cuando haces clic en ciertos enlaces o te
+          conectamos con un emisor, consulta nuestro
+<a href="/es/disclosure" data-astro-cid-sz7xmlte>Aviso para Anunciantes</a>.
+</p> <p class="fha-legal" data-astro-cid-sz7xmlte>
+* El programa de préstamo FHA con 3.5% de enganche es ofrecido por un
+          socio prestamista externo, no por ITIN Credit Card. No es una garantía de
+          aprobación, tasa ni condiciones. Todo financiamiento está sujeto a
+          suscripción del prestamista, aprobación crediticia, verificación de
+          ingresos y requisitos de elegibilidad del programa, los cuales varían
+          según el estado y pueden cambiar sin previo aviso.
+</p> </div> </div> </footer>  </body></html> 
