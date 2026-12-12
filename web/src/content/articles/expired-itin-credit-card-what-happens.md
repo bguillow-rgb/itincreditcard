@@ -16,8 +16,8 @@ category: "Credit Cards"
 relatedSlugs:
   - "2026-executive-order-itin-credit-card-applications"
   - "improve-credit-card-approval-odds-itin"
+  - "missed-late-payment-itin-credit-card"
   - "credit-card-f1-visa-holders-itin"
-  - "itin-credit-card-immigration-status-public-charge"
 faqs:
   - q: "Will my current credit card be closed if my ITIN expires?"
     a: "No. Card issuers verify your identity at the time of application, not on an ongoing basis. An ITIN expiration does not trigger an automatic account closure. Your card stays open, continues to report payment history to the credit bureaus, and works normally for purchases."
