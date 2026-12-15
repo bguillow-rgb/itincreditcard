@@ -14,10 +14,10 @@ publishedAt: "2026-11-25"
 author: "Research Desk"
 category: "Credit Cards"
 relatedSlugs:
+  - "meet-credit-card-spending-requirement-itin"
   - "gas-credit-card-itin-holders"
   - "grocery-credit-card-itin-holders"
   - "low-apr-credit-card-itin-holders"
-  - "no-annual-fee-credit-card-itin"
 faqs:
   - q: "Can I earn a credit card welcome bonus if I applied with an ITIN instead of an SSN?"
     a: "Yes. Once approved, your welcome bonus eligibility is identical to any other cardholder. The bonus is based on how much you spend in the required window, not on whether you used an ITIN or SSN to apply."
