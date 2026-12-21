@@ -17,7 +17,7 @@ relatedSlugs:
   - "credit-card-asylum-seeker-itin"
   - "credit-card-j1-visa-itin"
   - "credit-card-opt-visa-holder-itin"
-  - "itin-starter-credit-cards-ranked-zero-history"
+  - "itin-credit-card-strategy-year-by-year"
 faqs:
   - q: "Is there a legal limit to how many credit cards I can have with an ITIN?"
     a: "No. U.S. law does not cap the number of credit cards any person can hold, whether they use an SSN or an ITIN. The only limits are the ones each issuer sets based on your creditworthiness and income."
